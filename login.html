@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06100c">
+  <title>HireSphere AI | Login</title>
+  <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+  <div class="background-grid"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="auth-layout">
+
+    <!-- LEFT: BRANDING AND ROBOT -->
+    <section class="visual-panel">
+
+      <div class="brand">
+        <div class="brand-mark">H<span>.</span></div>
+        <div>
+          <h2>HireSphere <span>AI</span></h2>
+          <p>INTELLIGENCE MEETS OPPORTUNITY</p>
+        </div>
+      </div>
+
+      <div class="visual-content">
+
+        <div class="orbit-scene">
+
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+
+          <span class="orbit-dot dot-one"></span>
+          <span class="orbit-dot dot-two"></span>
+          <span class="orbit-dot dot-three"></span>
+
+          <!-- ROBOT -->
+          <div class="robot">
+            <div class="robot-antenna"></div>
+
+            <div class="robot-head">
+              <span class="robot-ear left-ear"></span>
+              <span class="robot-ear right-ear"></span>
+
+              <div class="robot-face">
+                <span class="robot-eye"></span>
+                <span class="robot-eye"></span>
+                <span class="robot-mouth"></span>
+              </div>
+            </div>
+
+            <div class="robot-neck"></div>
+
+            <div class="robot-body">
+              <span class="robot-core">H</span>
+              <span class="robot-body-light"></span>
+            </div>
+          </div>
+
+          <!-- SPEECH BUBBLE -->
+          <div class="robot-speech">
+            <span class="speech-label">HIRESHERE AI INTERVIEWER</span>
+            <p>Hello! Ready for your interview?</p>
+            <strong>Tell me about yourself!</strong>
+            <div class="typing-dots">
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+
+          <!-- FLOATING QUESTIONS -->
+          <div class="question-card question-one">
+            <span>01 / INTRODUCTION</span>
+            <strong>Tell me about yourself?</strong>
+          </div>
+
+          <div class="question-card question-two">
+            <span>02 / PERSONALITY</span>
+            <strong>What are your strengths?</strong>
+          </div>
+
+          <div class="question-card question-three">
+            <span>03 / CAREER</span>
+            <strong>Why should we hire you?</strong>
+          </div>
+
+          <div class="question-card question-four">
+            <span>04 / TECHNICAL</span>
+            <strong>Explain your technical skills.</strong>
+          </div>
+
+        </div>
+
+        <div class="hero-copy">
+          <div class="hero-tag">
+            <span class="live-dot"></span>
+            YOUR PLACEMENT JOURNEY STARTS HERE
+          </div>
+
+          <h1>Prepare smarter.<br>
+            <span>Achieve bigger.</span>
+          </h1>
+
+          <p>
+            One platform to sharpen your skills, build confidence
+            and get ready for your dream career.
+          </p>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature">
+            <span>01</span>
+            <p>Aptitude</p>
+          </div>
+          <div class="feature">
+            <span>02</span>
+            <p>Resume AI</p>
+          </div>
+          <div class="feature">
+            <span>03</span>
+            <p>Mock Interview</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual-footer">
+        <span>BUILT FOR THE NEXT GENERATION</span>
+        <span class="footer-line"></span>
+        <span>© 2026 HIRESHERE AI</span>
+      </div>
+
+    </section>
+
+
+    <!-- RIGHT: AUTHENTICATION -->
+    <section class="form-panel">
+
+      <div class="mobile-brand">
+        <div class="brand-mark">H<span>.</span></div>
+        <h2>HireSphere <span>AI</span></h2>
+      </div>
+
+      <div class="auth-card">
+
+        <div class="welcome-label">
+          <span class="live-dot"></span>
+          STUDENT PORTAL
+        </div>
+
+        <div class="auth-heading">
+          <h1 id="formTitle">Welcome back<span>.</span></h1>
+          <p id="formSubtitle">
+            Sign in to continue your placement journey.
+          </p>
+        </div>
+
+
+        <!-- STUDENT LOGIN -->
+        <form id="loginForm" class="auth-form">
+
+          <div class="input-group">
+            <label for="loginEmail">Email or Username</label>
+            <div class="input-box">
+              <span class="input-icon">✉</span>
+              <input id="loginEmail" type="text"
+                placeholder="Enter email or username"
+                autocomplete="username">
+            </div>
+            <small class="error" id="loginEmailError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="loginPassword">Password</label>
+            <div class="input-box">
+              <span class="input-icon">◇</span>
+              <input id="loginPassword" type="password"
+                placeholder="Enter your password"
+                autocomplete="current-password">
+              <button class="password-toggle" type="button"
+                data-target="loginPassword">Show</button>
+            </div>
+            <small class="error" id="loginPasswordError"></small>
+          </div>
+
+          <div class="form-options">
+            <label class="remember">
+              <input type="checkbox" id="rememberMe">
+              <span>Remember me</span>
+            </label>
+            <button type="button" class="text-link" id="forgotLink">
+              Forgot password?
+            </button>
+          </div>
+
+          <button class="primary-btn" type="submit">
+            <span>Sign In</span>
+            <b>→</b>
+          </button>
+
+        </form>
+
+
+        <!-- STUDENT CREATE ACCOUNT -->
+        <form id="signupForm" class="auth-form hidden" novalidate>
+
+          <div class="input-group">
+            <label for="studentName">Student Name</label>
+            <div class="input-box">
+              <span class="input-icon">◉</span>
+              <input id="studentName" type="text"
+                placeholder="Enter your full name">
+            </div>
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="studentEmail">Email Address</label>
+            <div class="input-box">
+              <span class="input-icon">✉</span>
+              <input id="studentEmail" type="email"
+                placeholder="you@example.com">
+            </div>
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="username">Choose Username</label>
+            <div class="input-box">
+              <span class="input-icon">@</span>
+              <input id="username" type="text"
+                placeholder="Create a username">
+            </div>
+            <small class="error" id="usernameError"></small>
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label for="dob">Date of Birth</label>
+              <div class="input-box">
+                <input id="dob" type="date">
+              </div>
+              <small class="error" id="dobError"></small>
+            </div>
+
+            <div class="input-group">
+              <label for="age">Age</label>
+              <div class="input-box">
+                <input id="age" type="text"
+                  placeholder="Auto calculated" readonly>
+              </div>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="course">Course</label>
+            <div class="input-box select-box">
+              <select id="course">
+                <option value="">Select your course</option>
+                <option value="BSc">B.Sc</option>
+                <option value="BCA">BCA</option>
+                <option value="BCom">B.Com</option>
+                <option value="BBA">BBA</option>
+                <option value="BE">B.E / B.Tech</option>
+                <option value="MSc">M.Sc</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <small class="error" id="courseError"></small>
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label for="currentYear">Current Year</label>
+              <div class="input-box select-box">
+                <select id="currentYear">
+                  <option value="">Select year</option>
+                  <option value="1">First year</option>
+                  <option value="2">Second year</option>
+                  <option value="3">Third year</option>
+                  <option value="4">Fourth year</option>
+                  <option value="5">Fifth year</option>
+                </select>
+              </div>
+              <small class="error" id="yearError"></small>
+            </div>
+
+            <div class="input-group">
+              <label for="passingYear">Passing Out Year</label>
+              <div class="input-box select-box">
+                <select id="passingYear">
+                  <option value="">Select year</option>
+                </select>
+              </div>
+              <small class="error" id="passingError"></small>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="signupPassword">Create Password</label>
+            <div class="input-box">
+              <span class="input-icon">◇</span>
+              <input id="signupPassword" type="password"
+                placeholder="Create a strong password"
+                autocomplete="new-password">
+              <button class="password-toggle" type="button"
+                data-target="signupPassword">Show</button>
+            </div>
+            <div class="strength-track">
+              <span id="strengthBar"></span>
+            </div>
+            <small class="hint">
+              8+ characters, uppercase, lowercase, number and symbol.
+            </small>
+            <small class="error" id="passwordError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="input-box">
+              <span class="input-icon">◇</span>
+              <input id="confirmPassword" type="password"
+                placeholder="Re-enter your password"
+                autocomplete="new-password">
+              <button class="password-toggle" type="button"
+                data-target="confirmPassword">Show</button>
+            </div>
+            <small class="error" id="confirmError"></small>
+          </div>
+
+          <label class="terms">
+            <input type="checkbox" id="terms">
+            <span>I agree to the Terms & Privacy Policy.</span>
+          </label>
+          <small class="error" id="termsError"></small>
+
+          <button class="primary-btn" type="submit">
+            <span>Create Student Account</span>
+            <b>→</b>
+          </button>
+
+        </form>
+
+
+        <!-- FORGOT PASSWORD -->
+        <form id="forgotForm" class="auth-form hidden">
+
+          <div class="input-group">
+            <label for="forgotEmail">Registered Email Address</label>
+            <div class="input-box">
+              <span class="input-icon">✉</span>
+              <input id="forgotEmail" type="email"
+                placeholder="Enter your registered email">
+            </div>
+            <small class="error" id="forgotEmailError"></small>
+          </div>
+
+          <button class="primary-btn" type="submit">
+            <span>Send Reset Instructions</span>
+            <b>→</b>
+          </button>
+
+          <button class="back-student" type="button" id="backFromForgot">
+            ← Back to Student Login
+          </button>
+
+        </form>
+
+
+        <!-- ADMIN / FACULTY LOGIN -->
+        <form id="staffForm" class="auth-form hidden">
+
+          <div class="role-notice">
+            <span class="role-symbol">✦</span>
+            <div>
+              <strong id="roleHeading">Administrator Portal</strong>
+              <small id="roleDescription">
+                Authorized administrators only.
+              </small>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="staffUsername">Official Username</label>
+            <div class="input-box">
+              <span class="input-icon">✉</span>
+              <input id="staffUsername" type="text"
+                placeholder="Enter your official username">
+            </div>
+            <small class="error" id="staffUsernameError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="staffPassword">Password</label>
+            <div class="input-box">
+              <span class="input-icon">◇</span>
+              <input id="staffPassword" type="password"
+                placeholder="Enter your password">
+              <button class="password-toggle" type="button"
+                data-target="staffPassword">Show</button>
+            </div>
+            <small class="error" id="staffPasswordError"></small>
+          </div>
+
+          <button class="primary-btn" type="submit">
+            <span id="staffButtonText">Admin Sign In</span>
+            <b>→</b>
+          </button>
+
+          <button class="back-student" type="button" id="backStudent">
+            ← Back to Student Login
+          </button>
+
+        </form>
+
+
+        <div class="message" id="formMessage" role="status"></div>
+
+
+        <!-- OTHER PORTALS -->
+        <div class="portal-section" id="portalSection">
+
+          <div class="portal-divider">
+            <span>OTHER PORTALS</span>
+          </div>
+
+          <div class="portal-buttons">
+
+            <button type="button" class="portal-btn" id="adminBtn">
+              <span class="portal-icon admin-icon">⌘</span>
+              <span>
+                <strong>Admin Login</strong>
+                <small>Administrator portal</small>
+              </span>
+              <b>↗</b>
+            </button>
+
+            <button type="button" class="portal-btn" id="facultyBtn">
+              <span class="portal-icon faculty-icon">▤</span>
+              <span>
+                <strong>Faculty Login</strong>
+                <small>Faculty portal</small>
+              </span>
+              <b>↗</b>
+            </button>
+
+          </div>
+        </div>
+
+
+        <!-- BOTTOM CREATE ACCOUNT / SIGN IN -->
+        <div class="auth-bottom" id="authBottom">
+          <span id="bottomText">Don't have an account?</span>
+          <button type="button" id="bottomAction">Create account</button>
+        </div>
+
+      </div>
+
+      <div class="security-note">
+        <span>◇</span>
+        YOUR INFORMATION IS PROTECTED
+      </div>
+
+    </section>
+  </main>
+
+  <script src="Login.js"></script>
+</body>
+</html>
